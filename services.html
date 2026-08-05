@@ -6,145 +6,30 @@
   <title>Aaron Ruddick | Production Services</title>
   <meta name="description" content="Professional music production and songwriting services. Song development, arrangement, mixing, mastering, and more.">
 
-  <link rel="icon" type="image/png" href="assets/img/logo_primary_black.png" sizes="32x32">
-  <link rel="stylesheet" href="assets/css/artist.css">
-  <style>
-    /* Services page specific styles */
-    .servicesHero {
-      min-height: 60vh;
-      display: grid;
-      place-items: center;
-      position: relative;
-      overflow: hidden;
-      padding: 110px 0 64px;
-    }
-
-    .servicesHero::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: linear-gradient(135deg, rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.8));
-      z-index: 1;
-    }
-
-    .servicesHero::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: 
-        radial-gradient(800px 600px at 40% 50%, rgba(100, 80, 150, 0.15), transparent 70%);
-      z-index: 2;
-    }
-
-    .servicesHeroContent {
-      position: relative;
-      z-index: 10;
-      width: min(920px, 100%);
-      text-align: center;
-    }
-
-    .servicesGrid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 18px;
-      margin-top: 18px;
-    }
-
-    .serviceCard {
-      border: 1px solid rgba(255, 255, 255, 0.10);
-      background: rgba(15, 15, 18, 0.65);
-      border-radius: 22px;
-      padding: 28px;
-      display: flex;
-      flex-direction: column;
-      transition: all 0.3s ease;
-    }
-
-    .serviceCard:hover {
-      background: rgba(15, 15, 18, 0.85);
-      border-color: rgba(245, 244, 242, 0.2);
-      transform: translateY(-2px);
-    }
-
-    .serviceCard h3 {
-      margin: 0 0 12px;
-      font-size: 16px;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--fg);
-    }
-
-    .serviceCard p {
-      margin: 0;
-      font-size: 14px;
-      line-height: 1.6;
-      color: var(--muted);
-    }
-
-    .serviceCardWide {
-      grid-column: 1 / -1;
-    }
-
-    .servicesLead {
-      max-width: 60ch;
-      margin: 24px auto;
-      font-size: 16px;
-      line-height: 1.6;
-      color: var(--muted);
-    }
-
-    .ctaContact {
-      margin-top: 48px;
-      padding-top: 48px;
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
-      text-align: center;
-    }
-
-    .ctaContact .sub {
-      max-width: 60ch;
-      margin: 0 auto 18px;
-    }
-
-    @media (max-width: 860px) {
-      .servicesGrid {
-        grid-template-columns: 1fr;
-      }
-
-      .serviceCardWide {
-        grid-column: 1;
-      }
-
-      .servicesHero {
-        min-height: 50vh;
-        padding: 80px 0 48px;
-      }
-
-      .servicesHeroContent {
-        text-align: center;
-      }
-
-      .title {
-        font-size: clamp(32px, 4vw, 48px);
-      }
-    }
-  </style>
+  <link rel="icon" type="image/png" href="assets/img/logo_primary_black.png">
+  <link rel="stylesheet" href="assets/css/artist.css?v=20260805-3">
 </head>
-<body>
+<body class="pageShell">
   <header class="topbar">
     <div class="container">
       <div class="topbarInner">
         <a class="brand" href="index.html" aria-label="Aaron Ruddick home">
-          <img src="assets/img/logo_primary_black.png" alt="AR mark">
+          <img src="assets/img/logo_primary_black.png" alt="">
           <div class="brandName">Aaron Ruddick</div>
         </a>
 
-        <nav class="nav" aria-label="Artist navigation">
+        <button class="navToggle" type="button" aria-expanded="false" aria-controls="artist-navigation" aria-label="Open navigation">
+          <span class="navToggleLabel">Menu</span>
+          <span class="navToggleGlyph" aria-hidden="true"><span></span><span></span></span>
+        </button>
+
+        <nav id="artist-navigation" class="nav" aria-label="Artist navigation">
           <a href="index.html#home">Home</a>
           <a href="index.html#music">Music</a>
           <a href="index.html#video">Video</a>
           <a href="index.html#photos">Visuals</a>
           <a href="index.html#updates">Updates</a>
-          <a href="services.html">Services</a>
+          <a href="services.html" aria-current="page">Services</a>
           <a href="https://aaronruddick.printful.me/" target="_blank" rel="noopener noreferrer">Store</a>
           <a href="index.html#contact">Contact</a>
         </nav>
@@ -153,15 +38,11 @@
   </header>
 
   <main>
-    <section class="servicesHero">
+    <section class="pageHero">
       <div class="container">
-        <div class="servicesHeroContent">
-          <div class="kicker">Professional Services</div>
-          <h1 class="title">Production & Songwriting</h1>
-          <p class="servicesLead">
-            Listening-first services that help songs move from rough ideas to finished, shareable releases.
-          </p>
-        </div>
+        <div class="pageKicker">Professional services</div>
+        <h1 class="title">Production & Songwriting</h1>
+        <p class="sub">Listening-first services that help songs move from rough ideas to finished, shareable releases.</p>
       </div>
     </section>
 
@@ -231,7 +112,7 @@
           <p class="sub">
             Get in touch to discuss your project, ask questions, or learn more about how these services can help your music.
           </p>
-          <div class="linksRow" style="justify-content: center;">
+          <div class="linksRow centeredLinks">
             <a class="btn btnPrimary" href="index.html#contact">Start a conversation</a>
             <a class="btn" href="mailto:aaron.ruddick@gmail.com">Email directly</a>
           </div>
@@ -240,16 +121,21 @@
     </section>
   </main>
 
-  <footer class="footer">
+  <footer id="site-footer" class="siteFooter">
     <div class="container">
-      © <span data-year></span> Aaron Ruddick Music.
-      <span class="footerPressLink">
-        <a href="index.html#contact">Contact</a> • 
-        <a href="index.html">Home</a>
-      </span>
+      <div class="footerTop">
+        <a class="footerBrand" href="index.html" aria-label="Aaron Ruddick home"><img src="assets/img/logo_primary_black.png" alt=""><span>Aaron Ruddick</span></a>
+        <nav class="footerNav" aria-label="Footer navigation">
+          <a href="index.html#home">Home</a><a href="songs.html">Music</a><a href="services.html">Services</a><a href="https://aaronruddick.printful.me/" target="_blank" rel="noopener noreferrer">Store</a><a href="index.html#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="footerBottom">
+        <div class="footerSocials" aria-label="Music links"><a href="https://open.spotify.com/artist/1kTKYkeaNmBaThYCrIlWmU" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/@aaron.ruddick" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://music.apple.com/us/artist/aaron-ruddick/1789224584" target="_blank" rel="noopener noreferrer">Apple Music</a></div>
+        <div class="footerLegal"><span>© <span data-year></span> Aaron Ruddick Music.</span><a href="terms.html">Terms</a><a href="https://illustratemagazine.com/stir-my-cup-in-time-by-aaron-ruddick-review/" target="_blank" rel="noopener noreferrer">Selected press</a></div>
+      </div>
     </div>
   </footer>
 
-  <script src="assets/js/artist.js"></script>
+  <script src="assets/js/artist.js?v=20260805-3"></script>
 </body>
 </html>

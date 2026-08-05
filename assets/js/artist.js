@@ -6,9 +6,43 @@
 */
 
 (function () {
+  // Persistent site header and mobile navigation
+  const topbar = document.querySelector(".topbar");
+  const navToggle = document.querySelector(".navToggle");
+  const nav = document.getElementById("artist-navigation");
+
+  function setNavigationOpen(open) {
+    if (!navToggle || !nav) return;
+    nav.classList.toggle("isOpen", open);
+    navToggle.classList.toggle("isOpen", open);
+    navToggle.setAttribute("aria-expanded", String(open));
+    navToggle.setAttribute("aria-label", open ? "Close navigation" : "Open navigation");
+    const label = navToggle.querySelector(".navToggleLabel");
+    if (label) label.textContent = open ? "Close" : "Menu";
+  }
+
+  if (topbar) {
+    const updateHeader = () => topbar.classList.toggle("isScrolled", window.scrollY > 24);
+    updateHeader();
+    window.addEventListener("scroll", updateHeader, { passive: true });
+  }
+
+  if (navToggle && nav) {
+    navToggle.addEventListener("click", () => {
+      setNavigationOpen(navToggle.getAttribute("aria-expanded") !== "true");
+    });
+    nav.addEventListener("click", (event) => {
+      if (event.target.closest("a")) setNavigationOpen(false);
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") setNavigationOpen(false);
+    });
+  }
+
   // Footer year
-  const yearEl = document.querySelector("[data-year]");
-  if (yearEl) yearEl.textContent = new Date().getFullYear();
+  document.querySelectorAll("[data-year]").forEach((yearEl) => {
+    yearEl.textContent = new Date().getFullYear();
+  });
 
   // -----------------------------
   // Fan signup (Formspree AJAX)
