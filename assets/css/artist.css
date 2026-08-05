@@ -786,6 +786,17 @@ img.media{
   box-shadow:0 -14px 34px rgba(0,0,0,.24);
   backdrop-filter:blur(18px);
   -webkit-backdrop-filter:blur(18px);
+  opacity:1;
+  visibility:visible;
+  transform:translateY(0);
+  transition:transform .24s ease, opacity .2s ease, visibility 0s linear 0s;
+}
+.footerDock.isHidden{
+  opacity:0;
+  visibility:hidden;
+  pointer-events:none;
+  transform:translateY(calc(100% + 1px));
+  transition:transform .24s ease, opacity .2s ease, visibility 0s linear .24s;
 }
 .footerDockInner{
   min-height:54px;

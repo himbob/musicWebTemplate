@@ -44,6 +44,38 @@
     yearEl.textContent = new Date().getFullYear();
   });
 
+  // Keep the quick-listen dock available until the full footer enters view.
+  const siteFooter = document.getElementById("site-footer");
+  const footerDock = document.querySelector(".footerDock");
+
+  function setFooterDockHidden(hidden) {
+    if (!footerDock) return;
+    footerDock.classList.toggle("isHidden", hidden);
+    footerDock.toggleAttribute("inert", hidden);
+    if (hidden) {
+      footerDock.setAttribute("aria-hidden", "true");
+    } else {
+      footerDock.removeAttribute("aria-hidden");
+    }
+  }
+
+  if (siteFooter && footerDock) {
+    if ("IntersectionObserver" in window) {
+      const footerObserver = new IntersectionObserver(([entry]) => {
+        setFooterDockHidden(entry.isIntersecting);
+      });
+      footerObserver.observe(siteFooter);
+    } else {
+      const updateFooterDock = () => {
+        const footerBounds = siteFooter.getBoundingClientRect();
+        setFooterDockHidden(footerBounds.top < window.innerHeight && footerBounds.bottom > 0);
+      };
+      updateFooterDock();
+      window.addEventListener("scroll", updateFooterDock, { passive: true });
+      window.addEventListener("resize", updateFooterDock);
+    }
+  }
+
   // -----------------------------
   // Fan signup (Formspree AJAX)
   // -----------------------------
