@@ -232,6 +232,7 @@ section[id]{scroll-margin-top:82px}
   width:100%;
   height:auto;
   border-radius:12px;
+  filter:grayscale(1) brightness(.72) contrast(1.05);
 }
 .bioPortrait figcaption{margin-top:.75rem}
 @media (max-width: 600px){
