@@ -220,6 +220,23 @@ section[id]{scroll-margin-top:82px}
   text-transform:uppercase;
 }
 .small{color:var(--muted); font-size:14px; line-height:1.6}
+.bioLayout{
+  display:grid;
+  grid-template-columns:220px minmax(0, 1fr);
+  align-items:start;
+  gap:24px;
+}
+.bioPortrait{width:220px; max-width:100%; margin:0}
+.bioPortrait img{
+  display:block;
+  width:100%;
+  height:auto;
+  border-radius:12px;
+}
+.bioPortrait figcaption{margin-top:.75rem}
+@media (max-width: 600px){
+  .bioLayout{grid-template-columns:minmax(0, 1fr); gap:18px}
+}
 img.media{
   aspect-ratio:auto;
   height:auto;
