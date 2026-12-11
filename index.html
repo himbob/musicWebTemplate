@@ -16,30 +16,31 @@
   <link rel="stylesheet" href="assets/css/artist.css?v=20260805-5">
 
   <script id="artist-schema" type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "MusicGroup",
-    "name": "Aaron Ruddick",
-    "url": "https://www.aaronruddick.com/",
-    "sameAs": [
-      "https://open.spotify.com/artist/1kTKYkeaNmBaThYCrIlWmU",
-      "https://www.youtube.com/@aaron.ruddick",
-      "https://music.apple.com/us/artist/aaron-ruddick/1789224584",
-      "https://www.amazon.com/music/player/artists/B0DSGNPM4B/aaron-ruddick"
-    ]
-  }
-  </script>
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Aaron Ruddick",
+  "url": "https://www.aaronruddick.com/",
+  "sameAs": [
+    "https://open.spotify.com/artist/1kTKYkeaNmBaThYCrIlWmU",
+    "https://www.youtube.com/@aaron.ruddick",
+    "https://music.apple.com/us/artist/aaron-ruddick/1789224584",
+    "https://www.amazon.com/music/player/artists/B0DSGNPM4B/aaron-ruddick"
+  ],
+  "@id": "https://www.aaronruddick.com/#aaron-ruddick",
+  "alternateName": "Aaron McNair Ruddick",
+  "image": "https://www.aaronruddick.com/pictures/artist/aaron-mcnair-ruddick-singer-songwriter.jpg",
+  "jobTitle": "Singer-songwriter and music producer",
+  "description": "Santa Cruz, California-area singer-songwriter and music producer."
+}
+</script>
   <script id="current-song-schema" type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "MusicRecording",
     "name": "The River Knows",
     "description": "Outsiders follow the river toward something strange, secret, and free.",
-    "byArtist": {
-      "@type": "MusicGroup",
-      "name": "Aaron Ruddick",
-      "url": "https://www.aaronruddick.com/"
-    },
+    "byArtist": {"@id": "https://www.aaronruddick.com/#aaron-ruddick"},
     "datePublished": "2026-06-12",
     "url": "https://www.aaronruddick.com/song.html?id=the-river-knows",
     "image": "https://www.aaronruddick.com/pictures/songs/the-river-knows.png",
@@ -49,6 +50,8 @@
     ]
   }
   </script>
+  <meta name="author" content="Aaron McNair Ruddick">
+  <link rel="canonical" href="https://www.aaronruddick.com/">
 </head>
 <body>
   <header class="topbar">
@@ -286,10 +289,15 @@
     <section id="bio" class="section">
       <div class="container">
         <h2 class="h2">Bio</h2>
+        <figure style="margin:0 auto 2rem;max-width:540px">
+          <img src="pictures/artist/aaron-mcnair-ruddick-singer-songwriter.jpg" alt="Aaron McNair Ruddick, singer-songwriter, in a woodland setting" width="1604" height="1800" style="display:block;width:100%;height:auto;border-radius:12px">
+          <figcaption style="margin-top:.75rem">Aaron McNair Ruddick · Singer-songwriter</figcaption>
+          <a href="/press/">Official artist press kit</a>
+        </figure>
         <div class="card">
           <div class="cardPad">
             <div class="small">
-              Aaron Ruddick writes songs that live between memory, confession, cinema, and a quiet kind of magic.
+              Aaron McNair Ruddick, recording as Aaron Ruddick, is a singer-songwriter and music producer based in the Santa Cruz, California area. Aaron Ruddick writes songs that live between memory, confession, cinema, and a quiet kind of magic.
               Each release aims to make the emotion feel real, give the music a visual world, and invite the listener inside.
               Drawn to fantasy, mystery, love, and the strange beauty of ordinary moments, he uses music as a place
               to live between worlds and express feelings through magical landscapes.
