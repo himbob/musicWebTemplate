@@ -1,10 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.aaronruddick.com/</loc>
-    <lastmod>2026-06-13</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://www.aaronruddick.com/pictures/artist/aaron-ruddick-singer-songwriter.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://www.aaronruddick.com/songs.html</loc>
@@ -53,5 +57,11 @@
     <changefreq>yearly</changefreq>
     <priority>0.2</priority>
   </url>
-  <url><loc>https://www.aaronruddick.com/press/</loc></url>
+  <url>
+    <loc>https://www.aaronruddick.com/press/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <image:image>
+      <image:loc>https://www.aaronruddick.com/pictures/artist/aaron-ruddick-singer-songwriter.jpg</image:loc>
+    </image:image>
+  </url>
 </urlset>
