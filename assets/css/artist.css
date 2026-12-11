@@ -220,23 +220,31 @@ section[id]{scroll-margin-top:82px}
   text-transform:uppercase;
 }
 .small{color:var(--muted); font-size:14px; line-height:1.6}
-.bioLayout{
-  display:grid;
-  grid-template-columns:220px minmax(0, 1fr);
-  align-items:start;
-  gap:24px;
-}
-.bioPortrait{width:220px; max-width:100%; margin:0}
-.bioPortrait img{
+.bioLayout{display:flow-root}
+.bioPortrait{
+  float:left;
   display:block;
-  width:100%;
+  width:100px;
+  max-width:100%;
   height:auto;
-  border-radius:12px;
+  margin:0 18px 10px 0;
+  border-radius:8px;
   filter:grayscale(1) brightness(.72) contrast(1.05);
 }
-.bioPortrait figcaption{margin-top:.75rem}
+.bioCredit{
+  clear:both;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:baseline;
+  gap:6px 16px;
+  margin-top:16px;
+  padding-top:12px;
+  border-top:1px solid var(--hair);
+  font-size:12px;
+}
+.bioCredit a{text-decoration:underline; text-underline-offset:3px}
 @media (max-width: 600px){
-  .bioLayout{grid-template-columns:minmax(0, 1fr); gap:18px}
+  .bioPortrait{width:72px; margin-right:14px}
 }
 img.media{
   aspect-ratio:auto;
