@@ -1,0 +1,2658 @@
+{
+  "schemaVersion": "2.1.0",
+  "title": "Reference Tracks",
+  "tracks": [
+    {
+      "id": "track_299a85c346e7d73384d6",
+      "title": "High",
+      "artist": "Adekunle Gold, Davido",
+      "album": "High",
+      "albumArtist": "Adekunle Gold, Davido",
+      "releaseDate": "2021-09-03",
+      "genre": "Afropop",
+      "vocalRole": "Male Vocals",
+      "durationLabel": "3:14",
+      "awards": [],
+      "attributes": [
+        "Piano",
+        "Bass",
+        "Percussion"
+      ]
+    },
+    {
+      "id": "track_4e82388e2a34c8753e00",
+      "title": "Panic Room",
+      "artist": "Au/Ra, CamelPhat",
+      "album": "Panic Room",
+      "albumArtist": "Au/Ra, CamelPhat",
+      "releaseDate": "2018-07-28",
+      "genre": "Deep House",
+      "vocalRole": "Clean / Airy Female",
+      "durationLabel": "3:34",
+      "awards": [],
+      "attributes": [
+        "Sub bass",
+        "Stereo width",
+        "Airy",
+        "Bright",
+        "Groove"
+      ]
+    },
+    {
+      "id": "track_27d9fbd5f23b6557f661",
+      "title": "WHERE SHE GOES",
+      "artist": "Bad Bunny",
+      "album": "WHERE SHE GOES",
+      "albumArtist": "Bad Bunny",
+      "releaseDate": "2023-05-18",
+      "genre": "Latin Jersey Club",
+      "vocalRole": "Male Vocal / Rap",
+      "durationLabel": "3:52",
+      "awards": [],
+      "attributes": [
+        "Sub bass",
+        "Punch"
+      ]
+    },
+    {
+      "id": "track_3b35dc5e8bbb88f150b0",
+      "title": "How Does It Feel?",
+      "artist": "BAYNK, Cosmo's Midnight",
+      "album": "ADOLESCENCE",
+      "albumArtist": "BAYNK",
+      "releaseDate": "2022-01-14",
+      "genre": "Electronic Pop",
+      "vocalRole": "Male Vocal",
+      "durationLabel": "3:39",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Synths",
+        "Stereo width",
+        "Groove"
+      ]
+    },
+    {
+      "id": "track_41242a2ea1010a254cac",
+      "title": "Colors",
+      "artist": "Black Pumas",
+      "album": "Black Pumas",
+      "albumArtist": null,
+      "releaseDate": "2019",
+      "genre": "Psychedelic Soul",
+      "vocalRole": "Midrange Male",
+      "durationLabel": "4:07",
+      "awards": [],
+      "attributes": [
+        "Depth",
+        "Warm"
+      ]
+    },
+    {
+      "id": "track_321d0cec081b61da296e",
+      "title": "End Of The Affair",
+      "artist": "Ben Howard",
+      "album": "I Forget Where We Were",
+      "albumArtist": "Ben Howard",
+      "releaseDate": "2014-10-21",
+      "genre": "Experimental Folk",
+      "vocalRole": "Breathy Baritone/Tenor",
+      "durationLabel": "7:46",
+      "awards": [],
+      "attributes": [
+        "Guitar",
+        "Reverb",
+        "Depth",
+        "Airy",
+        "Dark",
+        "Baritone"
+      ]
+    },
+    {
+      "id": "track_cfafebe19e428966feb1",
+      "title": "WILDFLOWER",
+      "artist": "Billie Eilish",
+      "album": "HIT ME HARD AND SOFT",
+      "albumArtist": "Billie Eilish",
+      "releaseDate": "2024",
+      "genre": "Folk Pop",
+      "vocalRole": "Intimate Female",
+      "durationLabel": "4:21",
+      "awards": [],
+      "attributes": [
+        "Intimate"
+      ]
+    },
+    {
+      "id": "track_8cceebe8a0b5f94072e0",
+      "title": "BIRDS OF A FEATHER",
+      "artist": "Billie Eilish",
+      "album": "HIT ME HARD AND SOFT",
+      "albumArtist": "Billie Eilish",
+      "releaseDate": "2024-05-17",
+      "genre": "Synth Pop",
+      "vocalRole": "Bright/Intimate Female",
+      "durationLabel": "3:30",
+      "awards": [],
+      "attributes": [
+        "Synths",
+        "Airy",
+        "Intimate",
+        "Bright"
+      ]
+    },
+    {
+      "id": "track_5842b50b44590ca7e542",
+      "title": "Turn Your Lights Down Low",
+      "artist": "Bob Marley & The Wailers, Ms. Lauryn Hill",
+      "album": "Chant Down Babylon",
+      "albumArtist": "Bob Marley & The Wailers",
+      "releaseDate": "1999-11-16",
+      "genre": "Reggae Soul",
+      "vocalRole": "Male + Female Vocal",
+      "durationLabel": "5:46",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Groove"
+      ]
+    },
+    {
+      "id": "track_87e44d9007619e201b9a",
+      "title": "Hey, Ma",
+      "artist": "Bon Iver",
+      "album": "i,i",
+      "albumArtist": "Bon Iver",
+      "releaseDate": "2019-08-09",
+      "genre": "Folktronica",
+      "vocalRole": "Falsetto / Layered Male",
+      "durationLabel": "3:37",
+      "awards": [],
+      "attributes": [
+        "Vocal harmonies",
+        "Stereo width",
+        "Falsetto"
+      ]
+    },
+    {
+      "id": "track_20b67d61e76d94204cd7",
+      "title": "Walk Home",
+      "artist": "Bon Iver",
+      "album": "SABLE, fABLE",
+      "albumArtist": "Bon Iver",
+      "releaseDate": "2025-04-11",
+      "genre": "Folktronica",
+      "vocalRole": "Layered Male",
+      "durationLabel": "3:46",
+      "awards": [],
+      "attributes": [
+        "Drums",
+        "Synths",
+        "Room ambience"
+      ]
+    },
+    {
+      "id": "track_b80037699186481a94b5",
+      "title": "UNDERRATED",
+      "artist": "Brodha V",
+      "album": "UNDERRATED",
+      "albumArtist": "Brodha V",
+      "releaseDate": "2025-12-12",
+      "genre": "Hip-Hop",
+      "vocalRole": "Male Rap",
+      "durationLabel": "3:15",
+      "awards": [],
+      "attributes": []
+    },
+    {
+      "id": "track_57e3b81cbccb22ee1d84",
+      "title": "Last Last",
+      "artist": "Burna Boy",
+      "album": "Afro Beats",
+      "albumArtist": "Various Artists",
+      "releaseDate": "2023-02-10",
+      "genre": "Afrobeats",
+      "vocalRole": "Warm Baritone/Tenor",
+      "durationLabel": "2:52",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Percussion",
+        "Warm",
+        "Groove",
+        "Baritone"
+      ]
+    },
+    {
+      "id": "track_d707bee477a0c0186831",
+      "title": "Tú Me Dejaste De Querer",
+      "artist": "C. Tangana, Niño de Elche, La Hungara",
+      "album": "El Madrileño",
+      "albumArtist": "C. Tangana",
+      "releaseDate": "2021-02-21",
+      "genre": "Nuevo Flamenco",
+      "vocalRole": "Contrasting Male + Female",
+      "durationLabel": "3:18",
+      "awards": [
+        {
+          "scope": "album",
+          "work": "El Madrileño",
+          "year": 2021,
+          "category": "Latin Grammy: Best Engineered Album",
+          "status": "winner",
+          "sourceUrl": "https://www.latingrammy.com/en/awards/categories/best-engineered-album/2021/"
+        }
+      ],
+      "attributes": [
+        "Sub bass"
+      ]
+    },
+    {
+      "id": "track_16fb084ae4bfe67f4fd3",
+      "title": "Try as I May (Live at Carnegie Hall)",
+      "artist": "Cameron Winter",
+      "album": "Live at Carnegie Hall",
+      "albumArtist": "Cameron Winter",
+      "releaseDate": "2026-10-09",
+      "genre": "Live Piano - Baritone Vocal",
+      "vocalRole": "Baritone Vocal",
+      "durationLabel": "5:36",
+      "awards": [],
+      "attributes": [
+        "Piano",
+        "Room ambience",
+        "Live recording",
+        "Baritone"
+      ]
+    },
+    {
+      "id": "track_73231c0fbcb4f7b8172a",
+      "title": "Who Cares? (Take 5 / Remastered 2024)",
+      "artist": "Cannonball Adderley",
+      "album": "Know What I Mean? (Remastered 2024)",
+      "albumArtist": "Cannonball Adderley, Bill Evans",
+      "releaseDate": "1960",
+      "genre": "Hard Bop",
+      "vocalRole": "Instrumental",
+      "durationLabel": "5:57",
+      "awards": [],
+      "attributes": [
+        "Piano",
+        "Saxophone",
+        "Room ambience",
+        "Instrumental"
+      ]
+    },
+    {
+      "id": "track_41b2bc88c5e70bfb15ab",
+      "title": "Attention",
+      "artist": "Charlie Puth",
+      "album": "Attention",
+      "albumArtist": "Charlie Puth",
+      "releaseDate": "2017-04-21",
+      "genre": "Funk Pop",
+      "vocalRole": "Male Vocal",
+      "durationLabel": "3:31",
+      "awards": [],
+      "attributes": [
+        "Bass"
+      ]
+    },
+    {
+      "id": "track_15951653d27dc7225c9d",
+      "title": "Baddadan",
+      "artist": "Chase & Status, Bou, Irah, Flowdan, Trigga, Takura",
+      "album": "Baddadan",
+      "albumArtist": "Chase & Status, Bou, Irah, Flowdan, Trigga, Takura",
+      "releaseDate": "2023-07-27",
+      "genre": "Drum & Bass",
+      "vocalRole": "Deep / Gritty Male MC",
+      "durationLabel": "2:57",
+      "awards": [],
+      "attributes": [
+        "Sub bass",
+        "Saturation"
+      ]
+    },
+    {
+      "id": "track_2a1177c148ef04398957",
+      "title": "This Is America",
+      "artist": "Childish Gambino",
+      "album": "This Is America",
+      "albumArtist": "Childish Gambino",
+      "releaseDate": "2018-05-06",
+      "genre": "Hip-Hop",
+      "vocalRole": "Midrange Male / Choir",
+      "durationLabel": "3:46",
+      "awards": [],
+      "attributes": [
+        "Sub bass",
+        "Vocal harmonies",
+        "Warm",
+        "Dry"
+      ]
+    },
+    {
+      "id": "track_998ab9d358c4127f6ce4",
+      "title": "Broken Halos",
+      "artist": "Chris Stapleton",
+      "album": "From A Room: Volume 1",
+      "albumArtist": "Chris Stapleton",
+      "releaseDate": "2017-05-05",
+      "genre": "Country Rock",
+      "vocalRole": "Raspy Baritone/Tenor",
+      "durationLabel": "3:01",
+      "awards": [],
+      "attributes": [
+        "Guitar",
+        "Warm",
+        "Saturation",
+        "Baritone"
+      ]
+    },
+    {
+      "id": "track_3632c87d2af191cf3c55",
+      "title": "Perfume do Invisível",
+      "artist": "CéU",
+      "album": "Perfume do Invisível - Single",
+      "albumArtist": "CéU",
+      "releaseDate": "2016-02-26",
+      "genre": "Electro-MPB",
+      "vocalRole": "Airy Female",
+      "durationLabel": "5:09",
+      "awards": [
+        {
+          "scope": "album",
+          "work": "Tropix",
+          "year": 2016,
+          "category": "Latin Grammy: Best Engineered Album",
+          "status": "winner",
+          "sourceUrl": "https://www.latingrammy.com/en/awards/categories/best-engineered-album/2016/"
+        }
+      ],
+      "attributes": [
+        "Sub bass",
+        "Synths",
+        "Warm",
+        "Airy"
+      ]
+    },
+    {
+      "id": "track_8a0ddf49ca7c7b1f585a",
+      "title": "Within",
+      "artist": "Daft Punk",
+      "album": "Random Access Memories",
+      "albumArtist": "Daft Punk",
+      "releaseDate": "2013-05-20",
+      "genre": "Electronic",
+      "vocalRole": "Vocoded Low Male",
+      "durationLabel": "3:49",
+      "awards": [
+        {
+          "scope": "album",
+          "work": "Random Access Memories",
+          "year": 2014,
+          "category": "Best Engineered Album, Non-Classical",
+          "status": "winner",
+          "sourceUrl": "https://www.grammy.com/awards/categories/best-engineered-album-non-classical/2014/"
+        }
+      ],
+      "attributes": [
+        "Piano",
+        "Depth",
+        "Warm",
+        "Groove"
+      ]
+    },
+    {
+      "id": "track_eaffe17ffb586f0ef93e",
+      "title": "Get Lucky (feat. Pharrell Williams and Nile Rodgers)",
+      "artist": "Daft Punk, Pharrell Williams, Nile Rodgers",
+      "album": "Random Access Memories",
+      "albumArtist": "Daft Punk",
+      "releaseDate": "2013-05-20",
+      "genre": "Electronic",
+      "vocalRole": "Male Lead / Layered Vocals",
+      "durationLabel": "6:10",
+      "awards": [
+        {
+          "scope": "track",
+          "work": "Get Lucky",
+          "year": 2014,
+          "category": "Record Of The Year",
+          "status": "winner",
+          "sourceUrl": "https://www.grammy.com/songs/get-lucky/"
+        },
+        {
+          "scope": "track",
+          "work": "Get Lucky",
+          "year": 2014,
+          "category": "Best Pop Duo/Group Performance",
+          "status": "winner",
+          "sourceUrl": "https://www.grammy.com/songs/get-lucky/"
+        }
+      ],
+      "attributes": [
+        "Guitar",
+        "Bass",
+        "Vocal harmonies",
+        "Groove"
+      ]
+    },
+    {
+      "id": "track_ffa28ea45a01275c4e22",
+      "title": "9 Crimes",
+      "artist": "Damien Rice",
+      "album": "9",
+      "albumArtist": "Damien Rice",
+      "releaseDate": "2006",
+      "genre": "Indie Folk",
+      "vocalRole": "Intimate Male + Female",
+      "durationLabel": "3:39",
+      "awards": [],
+      "attributes": [
+        "Piano",
+        "Room ambience",
+        "Depth",
+        "Intimate"
+      ]
+    },
+    {
+      "id": "track_557b012a33e747e7c371",
+      "title": "Delicate",
+      "artist": "Damien Rice",
+      "album": "O",
+      "albumArtist": "Damien Rice",
+      "releaseDate": "2002",
+      "genre": "Indie Folk",
+      "vocalRole": "Intimate Male",
+      "durationLabel": "5:12",
+      "awards": [],
+      "attributes": [
+        "Stereo width",
+        "Intimate"
+      ]
+    },
+    {
+      "id": "track_663d4040d3db5bada267",
+      "title": "The Blower's Daughter",
+      "artist": "Damien Rice",
+      "album": "O",
+      "albumArtist": "Damien Rice",
+      "releaseDate": "2002",
+      "genre": "Indie Folk",
+      "vocalRole": "Intimate Male",
+      "durationLabel": "4:47",
+      "awards": [],
+      "attributes": [
+        "Acoustic",
+        "Guitar",
+        "Strings",
+        "Warm",
+        "Intimate"
+      ]
+    },
+    {
+      "id": "track_c22c422c3a33b534a286",
+      "title": "King of a One Horse Town",
+      "artist": "Dan Auerbach",
+      "album": "Waiting on a Song",
+      "albumArtist": "Dan Auerbach",
+      "releaseDate": "2017",
+      "genre": "Americana",
+      "vocalRole": "Midrange Male",
+      "durationLabel": "3:46",
+      "awards": [],
+      "attributes": [
+        "Guitar",
+        "Drums",
+        "Warm",
+        "Analog texture",
+        "Saturation",
+        "Punch"
+      ]
+    },
+    {
+      "id": "track_b86a3bdc0b50c69f1d04",
+      "title": "El Lado Oscuro del Corazón",
+      "artist": "Dante Spinetta",
+      "album": "Mesa Dulce",
+      "albumArtist": "Dante Spinetta",
+      "releaseDate": "2022-11-24",
+      "genre": "Latin Funk Soul",
+      "vocalRole": "Male Vocal",
+      "durationLabel": "4:03",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Drums",
+        "Groove"
+      ]
+    },
+    {
+      "id": "track_3b51e801c20341937a59",
+      "title": "Lazarus",
+      "artist": "David Bowie",
+      "album": "Blackstar",
+      "albumArtist": "David Bowie",
+      "releaseDate": "2016-01-08",
+      "genre": "Art Rock - Baritone Vocal",
+      "vocalRole": "Baritone Vocal",
+      "durationLabel": "6:24",
+      "awards": [
+        {
+          "scope": "album",
+          "work": "Blackstar",
+          "year": 2017,
+          "category": "Best Engineered Album, Non-Classical",
+          "status": "winner",
+          "sourceUrl": "https://www.grammy.com/awards/categories/best-engineered-album-non-classical/2017/"
+        }
+      ],
+      "attributes": [
+        "Depth",
+        "Dark",
+        "Baritone"
+      ]
+    },
+    {
+      "id": "track_fdbf238e51ffe45a9734",
+      "title": "Strobe",
+      "artist": "deadmau5",
+      "album": "Strobe",
+      "albumArtist": "deadmau5",
+      "releaseDate": "2024-09-13",
+      "genre": "Progressive House",
+      "vocalRole": "Instrumental",
+      "durationLabel": "10:37",
+      "awards": [],
+      "attributes": [
+        "Synths",
+        "Stereo width",
+        "Instrumental"
+      ]
+    },
+    {
+      "id": "track_e7ca7e9837a08259f42c",
+      "title": "Crossing Beyond ((Duke Mushrooom Remix))",
+      "artist": "Desert Dwellers",
+      "album": "DownTemple Dub: Remixed",
+      "albumArtist": null,
+      "releaseDate": "2012",
+      "genre": "Downtempo",
+      "vocalRole": "Instrumental",
+      "durationLabel": "5:52",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Sub bass",
+        "Depth",
+        "Instrumental"
+      ]
+    },
+    {
+      "id": "track_30e2bcc24cd997a00307",
+      "title": "Brothers in Arms",
+      "artist": "Dire Straits",
+      "album": "80's Ballads",
+      "albumArtist": "Various Artists",
+      "releaseDate": "2023-06-03",
+      "genre": "Classic Rock",
+      "vocalRole": "Warm Baritone/Tenor",
+      "durationLabel": "6:59",
+      "awards": [
+        {
+          "scope": "album",
+          "work": "Brothers In Arms",
+          "year": 1986,
+          "category": "Best Engineered Recording - Non-Classical",
+          "status": "winner",
+          "sourceUrl": "https://www.grammy.com/awards/28th-annual-grammy-awards/"
+        }
+      ],
+      "attributes": [
+        "Depth",
+        "Warm",
+        "Baritone"
+      ]
+    },
+    {
+      "id": "track_f3fc744ee30bec38ae94",
+      "title": "Waterfall",
+      "artist": "Disclosure, RAYE",
+      "album": "Waterfall",
+      "albumArtist": "Disclosure, RAYE",
+      "releaseDate": "2022-03-22",
+      "genre": "UK Garage",
+      "vocalRole": "Airy Female",
+      "durationLabel": "3:52",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Sub bass",
+        "Drums",
+        "Airy",
+        "Bright",
+        "Groove"
+      ]
+    },
+    {
+      "id": "track_f9b66a02c8282df96c15",
+      "title": "Don't Start Now",
+      "artist": "Dua Lipa",
+      "album": "Don't Start Now",
+      "albumArtist": "Dua Lipa",
+      "releaseDate": "2019-10-31",
+      "genre": "Nu Disco",
+      "vocalRole": "Clear Pop Female",
+      "durationLabel": "3:03",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Percussion",
+        "Groove"
+      ]
+    },
+    {
+      "id": "track_a3ab2372c09dfab78f28",
+      "title": "Goodbye Mr. Blue",
+      "artist": "Father John Misty",
+      "album": "Chloë and the Next 20th Century",
+      "albumArtist": "Father John Misty",
+      "releaseDate": "2022-04-08",
+      "genre": "Folk Rock",
+      "vocalRole": "Male Vocal",
+      "durationLabel": "5:00",
+      "awards": [],
+      "attributes": [
+        "Acoustic",
+        "Guitar"
+      ]
+    },
+    {
+      "id": "track_a151a5190299918e3213",
+      "title": "Mahashmashana",
+      "artist": "Father John Misty",
+      "album": "Mahashmashana",
+      "albumArtist": "Father John Misty",
+      "releaseDate": "2024-11-22",
+      "genre": "Orchestral Pop",
+      "vocalRole": "Baritone/Tenor Male",
+      "durationLabel": "9:20",
+      "awards": [],
+      "attributes": [
+        "Strings",
+        "Brass",
+        "Warm",
+        "Analog texture",
+        "Baritone"
+      ]
+    },
+    {
+      "id": "track_f61de3802d89f690fcdb",
+      "title": "Dreams (2018 Remaster)",
+      "artist": "Fleetwood Mac",
+      "album": "4th of July Party",
+      "albumArtist": "Various Artists",
+      "releaseDate": "2025-05-24",
+      "genre": "Soft Rock",
+      "vocalRole": "Warm Alto Female",
+      "durationLabel": "4:17",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Drums",
+        "Warm",
+        "Dry",
+        "Analog texture",
+        "Groove"
+      ]
+    },
+    {
+      "id": "track_4efee601e7e841e14e47",
+      "title": "Run",
+      "artist": "Foo Fighters",
+      "album": "Concrete and Gold",
+      "albumArtist": "Foo Fighters",
+      "releaseDate": "2017-09-15",
+      "genre": "Hard Rock",
+      "vocalRole": "Aggressive Rock Male",
+      "durationLabel": "5:23",
+      "awards": [],
+      "attributes": [
+        "Guitar",
+        "Drums",
+        "Saturation",
+        "Punch"
+      ]
+    },
+    {
+      "id": "track_d6e6f01914919ade32da",
+      "title": "Bali Run - 2021 Remastered",
+      "artist": "Fourplay",
+      "album": "Fourplay (30th Anniversary Edition)",
+      "albumArtist": "Fourplay",
+      "releaseDate": "1991",
+      "genre": "Smooth Jazz",
+      "vocalRole": "Instrumental",
+      "durationLabel": "5:32",
+      "awards": [],
+      "attributes": [
+        "Bright",
+        "Instrumental"
+      ]
+    },
+    {
+      "id": "track_012f538f3ca82efaebf0",
+      "title": "Quadrille - 2021 Remastered",
+      "artist": "Fourplay",
+      "album": "Fourplay (30th Anniversary Edition)",
+      "albumArtist": "Fourplay",
+      "releaseDate": "1991",
+      "genre": "Smooth Jazz",
+      "vocalRole": "Instrumental",
+      "durationLabel": "5:43",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Warm",
+        "Instrumental"
+      ]
+    },
+    {
+      "id": "track_fa75736d5863a48eda2e",
+      "title": "Like That",
+      "artist": "Future, Metro Boomin, Kendrick Lamar",
+      "album": "WE DON'T TRUST YOU",
+      "albumArtist": "Future, Metro Boomin",
+      "releaseDate": "2024-03-22",
+      "genre": "Trap",
+      "vocalRole": "Midrange Male Rap",
+      "durationLabel": "4:28",
+      "awards": [],
+      "attributes": [
+        "Sub bass",
+        "Dry"
+      ]
+    },
+    {
+      "id": "track_7400b14d78f5c0a8a188",
+      "title": "The Fall",
+      "artist": "Gregory Alan Isakov",
+      "album": "The Fall",
+      "albumArtist": "Gregory Alan Isakov",
+      "releaseDate": "2023-05-17",
+      "genre": "Indie Folk",
+      "vocalRole": "Warm Baritone/Tenor",
+      "durationLabel": "3:28",
+      "awards": [],
+      "attributes": [
+        "Acoustic",
+        "Reverb",
+        "Warm",
+        "Analog texture",
+        "Baritone"
+      ]
+    },
+    {
+      "id": "track_23003cb14982390539dc",
+      "title": "Liquid Spirit",
+      "artist": "Gregory Porter",
+      "album": "Cocktail Hour Jazz",
+      "albumArtist": "Various Artists",
+      "releaseDate": "2025-12-12",
+      "genre": "Vocal Jazz - Baritone Vocal",
+      "vocalRole": "Baritone Vocal",
+      "durationLabel": "3:36",
+      "awards": [
+        {
+          "scope": "album",
+          "work": "Liquid Spirit",
+          "year": 2014,
+          "category": "Best Jazz Vocal Album",
+          "status": "winner",
+          "sourceUrl": "https://www.grammy.com/awards/categories/best-jazz-vocal-album/2014/"
+        }
+      ],
+      "attributes": [
+        "Warm",
+        "Baritone"
+      ]
+    },
+    {
+      "id": "track_f8521414ea849ac336e8",
+      "title": "I Know This Place -, Pt. 2 (feat. Derek Gripper & Pino Forastiere) (Orchestrations)",
+      "artist": "Guy Buttery, Derek Gripper, Pino Forastiere",
+      "album": "I Know This Place -, Pt. 2 (feat. Derek Gripper & Pino Forastiere) [Orchestrations]",
+      "albumArtist": "Guy Buttery, Derek Gripper, Pino Forastiere",
+      "releaseDate": "2025-01-24",
+      "genre": "Acoustic Instrumental",
+      "vocalRole": "Instrumental",
+      "durationLabel": "3:36",
+      "awards": [],
+      "attributes": [
+        "Acoustic",
+        "Strings",
+        "Depth",
+        "Instrumental"
+      ]
+    },
+    {
+      "id": "track_17f9ee5d1cc3a544f3a6",
+      "title": "FAR AWAY",
+      "artist": "Gyakie",
+      "album": "MY DIARY - EP",
+      "albumArtist": "Gyakie",
+      "releaseDate": "2022-07-22",
+      "genre": "Afro Fusion",
+      "vocalRole": "Female Vocal",
+      "durationLabel": "3:16",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Groove"
+      ]
+    },
+    {
+      "id": "track_675bc9fdab92005b466e",
+      "title": "As It Was",
+      "artist": "Harry Styles",
+      "album": "As It Was",
+      "albumArtist": "Harry Styles",
+      "releaseDate": "2022-03-31",
+      "genre": "Synth Pop",
+      "vocalRole": "Mid/High Male",
+      "durationLabel": "2:47",
+      "awards": [
+        {
+          "scope": "album",
+          "work": "Harry's House",
+          "year": 2023,
+          "category": "Best Engineered Album, Non-Classical",
+          "status": "winner",
+          "sourceUrl": "https://www.grammy.com/awards/categories/best-engineered-album-non-classical/2023/"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": "track_06a707290f9f2e58f7d9",
+      "title": "Work Song",
+      "artist": "Hozier",
+      "album": "Hozier (Expanded Edition)",
+      "albumArtist": null,
+      "releaseDate": "2014",
+      "genre": "Gospel Blues - Baritone Vocal",
+      "vocalRole": "Baritone Vocal",
+      "durationLabel": "3:50",
+      "awards": [],
+      "attributes": [
+        "Room ambience",
+        "Warm",
+        "Baritone"
+      ]
+    },
+    {
+      "id": "track_39f0715a987c2514ab29",
+      "title": "Too Sweet",
+      "artist": "Hozier",
+      "album": "Unheard",
+      "albumArtist": "Hozier",
+      "releaseDate": "2024-03-22",
+      "genre": "Retro Soul",
+      "vocalRole": "Rich Baritone/Tenor",
+      "durationLabel": "4:11",
+      "awards": [],
+      "attributes": [
+        "Punch",
+        "Groove",
+        "Baritone"
+      ]
+    },
+    {
+      "id": "track_1b440e856a8f68ae13e0",
+      "title": "Mi Gente",
+      "artist": "J Balvin, Willy William",
+      "album": "Mi Gente",
+      "albumArtist": "J Balvin, Willy William",
+      "releaseDate": "2017-06-29",
+      "genre": "Reggaeton",
+      "vocalRole": "Midrange Male",
+      "durationLabel": "3:09",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Sub bass",
+        "Percussion"
+      ]
+    },
+    {
+      "id": "track_fe374864a6618865433d",
+      "title": "Over and Over and Over",
+      "artist": "Jack White",
+      "album": "Boarding House Reach",
+      "albumArtist": "Jack White",
+      "releaseDate": "2018-03-23",
+      "genre": "Garage Rock",
+      "vocalRole": "Gritty Rock Male",
+      "durationLabel": "3:36",
+      "awards": [],
+      "attributes": [
+        "Saturation",
+        "Punch"
+      ]
+    },
+    {
+      "id": "track_b48f506df6da32af9697",
+      "title": "Bird on a Wire (Digitally Remastered)",
+      "artist": "Jennifer Warnes",
+      "album": "Famous Blue Raincoat: 20th Anniversary Edition (Digitally Remastered)",
+      "albumArtist": "Jennifer Warnes",
+      "releaseDate": "1987-01-01",
+      "genre": "Folk Rock",
+      "vocalRole": "Warm Contralto Female",
+      "durationLabel": "4:42",
+      "awards": [],
+      "attributes": [
+        "Percussion",
+        "Room ambience",
+        "Warm"
+      ]
+    },
+    {
+      "id": "track_7999912274f5fc6ae70b",
+      "title": "Pleasure",
+      "artist": "Jolin",
+      "album": "Pleasure",
+      "albumArtist": "Jolin",
+      "releaseDate": "2025-05-28",
+      "genre": "Dance Pop",
+      "vocalRole": "Female Pop",
+      "durationLabel": "2:48",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Synths"
+      ]
+    },
+    {
+      "id": "track_618030586fed4530f4de",
+      "title": "Toco madera",
+      "artist": "Jorge Drexler",
+      "album": "Taracá",
+      "albumArtist": "Jorge Drexler",
+      "releaseDate": "2026-03-13",
+      "genre": "Latin Pop",
+      "vocalRole": "Male Vocal",
+      "durationLabel": "3:17",
+      "awards": [],
+      "attributes": [
+        "Acoustic"
+      ]
+    },
+    {
+      "id": "track_f345e634aa4546b18df6",
+      "title": "Ouro Marrom",
+      "artist": "Jota.pê",
+      "album": "Se o Meu Peito Fosse o Mundo",
+      "albumArtist": "Jota.pê",
+      "releaseDate": "2024-03-13",
+      "genre": "Contemporary MPB",
+      "vocalRole": "Warm Midrange Male",
+      "durationLabel": "4:39",
+      "awards": [
+        {
+          "scope": "album",
+          "work": "Se o Meu Peito Fosse o Mundo",
+          "year": 2024,
+          "category": "Latin Grammy: Best Engineered Album",
+          "status": "winner",
+          "sourceUrl": "https://www.latingrammy.com/en/awards/categories/best-engineered-album/2024/"
+        }
+      ],
+      "attributes": [
+        "Guitar",
+        "Percussion",
+        "Warm"
+      ]
+    },
+    {
+      "id": "track_826976fdedb23b8df7ca",
+      "title": "Loneliest Girl",
+      "artist": "Kacey Musgraves",
+      "album": "Middle of Nowhere",
+      "albumArtist": "Kacey Musgraves",
+      "releaseDate": "2026-05-01",
+      "genre": "Country Folk",
+      "vocalRole": "Warm Alt-Country Female",
+      "durationLabel": "4:16",
+      "awards": [
+        {
+          "scope": "album",
+          "work": "Middle of Nowhere",
+          "year": 2027,
+          "category": "Best Contemporary Country Album",
+          "status": "nominee",
+          "sourceUrl": "https://www.grammy.com/albums/middle-of-nowhere/"
+        }
+      ],
+      "attributes": [
+        "Warm"
+      ]
+    },
+    {
+      "id": "track_437dabab08ff194bf0cb",
+      "title": "Slow Burn",
+      "artist": "Kacey Musgraves",
+      "album": "Golden Hour",
+      "albumArtist": "Kacey Musgraves",
+      "releaseDate": "2018-03-30",
+      "genre": "Country Folk",
+      "vocalRole": "Warm Alt-Country Female",
+      "durationLabel": "4:06",
+      "awards": [],
+      "attributes": [
+        "Acoustic",
+        "Room ambience",
+        "Depth",
+        "Warm",
+        "Airy",
+        "Analog texture"
+      ]
+    },
+    {
+      "id": "track_4d5f9e6686755b58740d",
+      "title": "Way down We Go",
+      "artist": "Kaleo",
+      "album": "A/B",
+      "albumArtist": null,
+      "releaseDate": "2016",
+      "genre": "Blues Rock",
+      "vocalRole": "Deep Baritone/Bass-Baritone",
+      "durationLabel": "3:40",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Reverb",
+        "Baritone"
+      ]
+    },
+    {
+      "id": "track_43e815c75b5cf0162d34",
+      "title": "POWER",
+      "artist": "Kanye West",
+      "album": "My Beautiful Dark Twisted Fantasy",
+      "albumArtist": "Kanye West",
+      "releaseDate": "2010-11-22",
+      "genre": "Hip-Hop",
+      "vocalRole": "Midrange Male Rap",
+      "durationLabel": "4:52",
+      "awards": [],
+      "attributes": [
+        "Drums",
+        "Vocal harmonies",
+        "Punch"
+      ]
+    },
+    {
+      "id": "track_7d4859c59cc7a6f9b9b3",
+      "title": "luther",
+      "artist": "Kendrick Lamar",
+      "album": "GNX",
+      "albumArtist": "Kendrick Lamar",
+      "releaseDate": "2024",
+      "genre": "Contemporary R&B",
+      "vocalRole": "Warm Male + Female",
+      "durationLabel": "2:58",
+      "awards": [],
+      "attributes": [
+        "Sub bass",
+        "Warm"
+      ]
+    },
+    {
+      "id": "track_c7b127c3213d26b3973e",
+      "title": "Not Like Us",
+      "artist": "Kendrick Lamar",
+      "album": "Not Like Us",
+      "albumArtist": "Kendrick Lamar",
+      "releaseDate": "2024-05-04",
+      "genre": "Hip-Hop",
+      "vocalRole": "Midrange Male Rap",
+      "durationLabel": "4:34",
+      "awards": [],
+      "attributes": [
+        "Sub bass",
+        "Percussion",
+        "Dry"
+      ]
+    },
+    {
+      "id": "track_20285a96f774e2ab4e87",
+      "title": "All The Stars",
+      "artist": "Kendrick Lamar, SZA",
+      "album": "Black Panther The Album Music From And Inspired By",
+      "albumArtist": "Kendrick Lamar, SZA",
+      "releaseDate": "2018-02-09",
+      "genre": "Pop Rap",
+      "vocalRole": "Male + Female Pop/Rap",
+      "durationLabel": "3:52",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Stereo width"
+      ]
+    },
+    {
+      "id": "track_17358ae651a1c98cf750",
+      "title": "Ride",
+      "artist": "Klangkarussell",
+      "album": "Petrichor",
+      "albumArtist": "Klangkarussell",
+      "releaseDate": "2025-11-07",
+      "genre": "Dance Pop",
+      "vocalRole": "Sung Vocal",
+      "durationLabel": "3:46",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Synths",
+        "Stereo width",
+        "Groove"
+      ]
+    },
+    {
+      "id": "track_c82679d93e5c641c3853",
+      "title": "Habite-se",
+      "artist": "Lagum",
+      "album": "Depois do Fim",
+      "albumArtist": "Lagum",
+      "releaseDate": "2023-04-14",
+      "genre": "Pop Rock",
+      "vocalRole": "Midrange Male",
+      "durationLabel": "2:21",
+      "awards": [
+        {
+          "scope": "album",
+          "work": "Depois Do Fim",
+          "year": 2023,
+          "category": "Latin Grammy: Best Engineered Album",
+          "status": "nominee",
+          "sourceUrl": "https://www.latingrammy.com/en/awards/categories/best-engineered-album/2023/"
+        }
+      ],
+      "attributes": []
+    },
+    {
+      "id": "track_f926f2365a29163c391a",
+      "title": "You Want It Darker",
+      "artist": "Leonard Cohen",
+      "album": "You Want It Darker",
+      "albumArtist": "Leonard Cohen",
+      "releaseDate": "2016-10-21",
+      "genre": "Folk Rock - Baritone Vocal",
+      "vocalRole": "Baritone Vocal",
+      "durationLabel": "4:44",
+      "awards": [
+        {
+          "scope": "track",
+          "work": "You Want It Darker",
+          "year": 2018,
+          "category": "Best Rock Performance",
+          "status": "winner",
+          "sourceUrl": "https://www.grammy.com/awards/categories/best-rock-performance/2018/"
+        }
+      ],
+      "attributes": [
+        "Intimate",
+        "Dark",
+        "Baritone"
+      ]
+    },
+    {
+      "id": "track_59a4abec0b4d5b7b3bac",
+      "title": "CAJU",
+      "artist": "Liniker",
+      "album": "CAJU",
+      "albumArtist": "Liniker",
+      "releaseDate": "2024-08-19",
+      "genre": "Brazilian Soul",
+      "vocalRole": "Soulful Contralto",
+      "durationLabel": "4:27",
+      "awards": [
+        {
+          "scope": "album",
+          "work": "Caju",
+          "year": 2025,
+          "category": "Latin Grammy: Best Engineered Album",
+          "status": "nominee",
+          "sourceUrl": "https://www.latingrammy.com/en/awards/categories/best-engineered-album/2025/"
+        }
+      ],
+      "attributes": [
+        "Bass",
+        "Strings",
+        "Brass"
+      ]
+    },
+    {
+      "id": "track_73b83c6982a945db5af0",
+      "title": "Strong",
+      "artist": "London Grammar",
+      "album": "If You Wait (Deluxe)",
+      "albumArtist": "London Grammar",
+      "releaseDate": "2013-09-06",
+      "genre": "Indie Pop",
+      "vocalRole": "Soaring Contralto Female",
+      "durationLabel": "4:36",
+      "awards": [],
+      "attributes": [
+        "Sub bass",
+        "Reverb",
+        "Stereo width",
+        "Dark"
+      ]
+    },
+    {
+      "id": "track_53cecb8a7c94c1c8c5cc",
+      "title": "The Night We Met",
+      "artist": "Lord Huron",
+      "album": "Strange Trails",
+      "albumArtist": "Lord Huron",
+      "releaseDate": "2015-04-06",
+      "genre": "Indie Folk",
+      "vocalRole": "Warm Male",
+      "durationLabel": "3:28",
+      "awards": [],
+      "attributes": [
+        "Reverb",
+        "Depth",
+        "Warm",
+        "Analog texture"
+      ]
+    },
+    {
+      "id": "track_5b09c6e7e132507810e5",
+      "title": "Can You Hear The Music",
+      "artist": "Ludwig Goransson",
+      "album": "Oppenheimer (Original Motion Picture Soundtrack)",
+      "albumArtist": "Ludwig Goransson",
+      "releaseDate": "2023-07-21",
+      "genre": "Film Score",
+      "vocalRole": "Instrumental",
+      "durationLabel": "1:50",
+      "awards": [],
+      "attributes": [
+        "Strings",
+        "Groove",
+        "Instrumental"
+      ]
+    },
+    {
+      "id": "track_fde19b1701be718422ff",
+      "title": "Despacito",
+      "artist": "Luis Fonsi, Daddy Yankee",
+      "album": "Despacito",
+      "albumArtist": "Luis Fonsi, Daddy Yankee",
+      "releaseDate": "2017-01-13",
+      "genre": "Reggaeton",
+      "vocalRole": "Smooth Pop/Latin Male",
+      "durationLabel": "3:49",
+      "awards": [],
+      "attributes": [
+        "Guitar",
+        "Bass"
+      ]
+    },
+    {
+      "id": "track_47b76066919439258164",
+      "title": "TUTA GOLD",
+      "artist": "Mahmood",
+      "album": "Hot Bedroom Music",
+      "albumArtist": "Various Artists",
+      "releaseDate": "2025-01-31",
+      "genre": "Italian Pop",
+      "vocalRole": "Smooth Pop/Urban Male",
+      "durationLabel": "2:58",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Percussion"
+      ]
+    },
+    {
+      "id": "track_776219117231def9bb0b",
+      "title": "Dreamers",
+      "artist": "Mark Lockheart",
+      "album": "Dreamers",
+      "albumArtist": "Mark Lockheart",
+      "releaseDate": "2021-11-19",
+      "genre": "Contemporary Jazz",
+      "vocalRole": "Instrumental",
+      "durationLabel": "5:28",
+      "awards": [],
+      "attributes": [
+        "Acoustic",
+        "Brass",
+        "Instrumental"
+      ]
+    },
+    {
+      "id": "track_02afcec3ed93804818d7",
+      "title": "Aua Atu Rā",
+      "artist": "Marlon Williams",
+      "album": "Aua Atu Rā",
+      "albumArtist": "Marlon Williams",
+      "releaseDate": "2025-01-21",
+      "genre": "Indie Folk",
+      "vocalRole": "Warm Baritone/Tenor",
+      "durationLabel": "3:05",
+      "awards": [],
+      "attributes": [
+        "Vocal harmonies",
+        "Warm",
+        "Analog texture",
+        "Baritone"
+      ]
+    },
+    {
+      "id": "track_7164ea62e72b4a0bb820",
+      "title": "Angel (Remastered 2019)",
+      "artist": "Massive Attack, Horace Andy",
+      "album": "Mezzanine (Deluxe)",
+      "albumArtist": "Massive Attack",
+      "releaseDate": "1998-04-27",
+      "genre": "Trip-Hop",
+      "vocalRole": "Airy Falsetto / Dark",
+      "durationLabel": "6:23",
+      "awards": [],
+      "attributes": [
+        "Guitar",
+        "Bass",
+        "Sub bass",
+        "Airy",
+        "Dark",
+        "Saturation",
+        "Falsetto"
+      ]
+    },
+    {
+      "id": "track_1563725a0f9fab9ed769",
+      "title": "Bad News",
+      "artist": "Melody Gardot",
+      "album": "Currency Of Man (The Artist's Cut)",
+      "albumArtist": "Melody Gardot",
+      "releaseDate": "2015-06-01",
+      "genre": "Jazz Soul",
+      "vocalRole": "Female Vocal",
+      "durationLabel": "4:57",
+      "awards": [],
+      "attributes": [
+        "Acoustic",
+        "Depth"
+      ]
+    },
+    {
+      "id": "track_3cf74934c3d00796312f",
+      "title": "Billie Jean",
+      "artist": "Michael Jackson",
+      "album": "80 Totally 80s Hits",
+      "albumArtist": "Various Artists",
+      "releaseDate": "2014-03-03",
+      "genre": "Pop",
+      "vocalRole": "Crisp Tenor/Pop Male",
+      "durationLabel": "4:58",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Groove"
+      ]
+    },
+    {
+      "id": "track_b14760d0fb86ec1c482e",
+      "title": "Cold Little Heart (Radio Edit)",
+      "artist": "Michael Kiwanuka",
+      "album": "Cold Little Heart (Radio Edit)",
+      "albumArtist": null,
+      "releaseDate": "2015",
+      "genre": "Psychedelic Soul",
+      "vocalRole": "Warm Soul Male",
+      "durationLabel": "3:30",
+      "awards": [],
+      "attributes": [
+        "Stereo width",
+        "Warm",
+        "Airy",
+        "Dark"
+      ]
+    },
+    {
+      "id": "track_4bd39b8f112a3f65f981",
+      "title": "Pineapple Skies",
+      "artist": "Miguel",
+      "album": "War & Leisure",
+      "albumArtist": "Miguel",
+      "releaseDate": "2017-12-01",
+      "genre": "Funk",
+      "vocalRole": "Smooth Tenor Male",
+      "durationLabel": "4:41",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Synths",
+        "Stereo width",
+        "Bright",
+        "Groove"
+      ]
+    },
+    {
+      "id": "track_b9ef8969198ac4575b4c",
+      "title": "Bajo De La Piel",
+      "artist": "Milo j",
+      "album": "La Vida Era Más Corta",
+      "albumArtist": "Milo j",
+      "releaseDate": "2025-09-25",
+      "genre": "Argentine Folk Urban",
+      "vocalRole": "Male Vocal",
+      "durationLabel": "2:48",
+      "awards": [],
+      "attributes": [
+        "Acoustic",
+        "Strings"
+      ]
+    },
+    {
+      "id": "track_2e28f5bf89ce755af9dc",
+      "title": "Bad Kingdom",
+      "artist": "Moderat",
+      "album": "Bad Kingdom",
+      "albumArtist": "Moderat",
+      "releaseDate": "2013-06-28",
+      "genre": "IDM",
+      "vocalRole": "Dark Midrange Male",
+      "durationLabel": "4:23",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Warm",
+        "Dark",
+        "Analog texture"
+      ]
+    },
+    {
+      "id": "track_7cff536914c67ea971d3",
+      "title": "Cure (Acoustic)",
+      "artist": "Moonchild",
+      "album": "Cure (Acoustic)",
+      "albumArtist": "Moonchild",
+      "releaseDate": "2023-10-19",
+      "genre": "Acoustic Neo-Soul",
+      "vocalRole": "Intimate Female",
+      "durationLabel": "4:22",
+      "awards": [],
+      "attributes": [
+        "Acoustic",
+        "Brass",
+        "Keys",
+        "Warm",
+        "Intimate",
+        "Dry"
+      ]
+    },
+    {
+      "id": "track_b11f461e709bb8b41d01",
+      "title": "Cure",
+      "artist": "Moonchild",
+      "album": "Cure",
+      "albumArtist": "Moonchild",
+      "releaseDate": "2017-04-14",
+      "genre": "Neo-Soul",
+      "vocalRole": "Silky Female",
+      "durationLabel": "4:06",
+      "awards": [],
+      "attributes": [
+        "Sub bass",
+        "Synths",
+        "Keys",
+        "Warm"
+      ]
+    },
+    {
+      "id": "track_417b6e26a484827fbc85",
+      "title": "ZITTI E BUONI",
+      "artist": "Måneskin",
+      "album": "Brani di Sanremo",
+      "albumArtist": "Various Artists",
+      "releaseDate": "2024-02-02",
+      "genre": "Hard Rock",
+      "vocalRole": "Gritty Rock Male",
+      "durationLabel": "3:13",
+      "awards": [],
+      "attributes": [
+        "Guitar",
+        "Bass",
+        "Drums",
+        "Saturation"
+      ]
+    },
+    {
+      "id": "track_df099ee752015fd6930d",
+      "title": "Cancionera",
+      "artist": "Natalia Lafourcade",
+      "album": "Cancionera",
+      "albumArtist": "Natalia Lafourcade",
+      "releaseDate": "2025-04-25",
+      "genre": "Folk Pop",
+      "vocalRole": "Warm Intimate Female",
+      "durationLabel": "5:36",
+      "awards": [
+        {
+          "scope": "album",
+          "work": "Cancionera",
+          "year": 2025,
+          "category": "Latin Grammy: Best Engineered Album",
+          "status": "winner",
+          "sourceUrl": "https://www.latingrammy.com/en/awards/categories/best-engineered-album/2025/"
+        }
+      ],
+      "attributes": [
+        "Acoustic",
+        "Depth",
+        "Warm",
+        "Intimate"
+      ]
+    },
+    {
+      "id": "track_8f59ffe613df12f6b2ac",
+      "title": "Conversion",
+      "artist": "Nick Cave & The Bad Seeds",
+      "album": "Wild God",
+      "albumArtist": "Nick Cave & The Bad Seeds",
+      "releaseDate": "2024-08-30",
+      "genre": "Art Rock - Baritone Vocal",
+      "vocalRole": "Baritone Vocal",
+      "durationLabel": "5:18",
+      "awards": [],
+      "attributes": [
+        "Piano",
+        "Synths",
+        "Vocal harmonies",
+        "Depth",
+        "Dark",
+        "Baritone"
+      ]
+    },
+    {
+      "id": "track_9efb2965b08325e05fda",
+      "title": "End of August",
+      "artist": "Noah Kahan",
+      "album": "The Great Divide",
+      "albumArtist": "Noah Kahan",
+      "releaseDate": "2026-11-08",
+      "genre": "Folk Rock",
+      "vocalRole": "Intimate Male",
+      "durationLabel": "5:17",
+      "awards": [],
+      "attributes": [
+        "Acoustic",
+        "Keys",
+        "Room ambience",
+        "Intimate"
+      ]
+    },
+    {
+      "id": "track_685d43c64fad748e66b9",
+      "title": "Anomaly",
+      "artist": "Noisia",
+      "album": "Anomaly",
+      "albumArtist": "Noisia",
+      "releaseDate": "2016-06-10",
+      "genre": "Drum & Bass",
+      "vocalRole": "Instrumental",
+      "durationLabel": "4:03",
+      "awards": [],
+      "attributes": [
+        "Sub bass",
+        "Instrumental"
+      ]
+    },
+    {
+      "id": "track_68db6fe233996d3d8adf",
+      "title": "Don't Know Why",
+      "artist": "Norah Jones",
+      "album": "Brunch",
+      "albumArtist": "Various Artists",
+      "releaseDate": "2021-09-24",
+      "genre": "Vocal Jazz",
+      "vocalRole": "Warm Intimate Female",
+      "durationLabel": "3:06",
+      "awards": [
+        {
+          "scope": "album",
+          "work": "Come Away With Me",
+          "year": 2003,
+          "category": "Best Engineered Album, Non-Classical",
+          "status": "winner",
+          "sourceUrl": "https://www.grammy.com/awards/categories/best-engineered-album-non-classical/2003/"
+        }
+      ],
+      "attributes": [
+        "Acoustic",
+        "Warm",
+        "Intimate"
+      ]
+    },
+    {
+      "id": "track_ded39dcbe6cc27ac2fb9",
+      "title": "Timbuktu",
+      "artist": "Oumou Sangaré",
+      "album": "Timbuktu",
+      "albumArtist": "Oumou Sangaré",
+      "releaseDate": "2022-04-29",
+      "genre": "Wassoulou Blues",
+      "vocalRole": "Female Vocal",
+      "durationLabel": "3:42",
+      "awards": [],
+      "attributes": [
+        "Percussion",
+        "Strings"
+      ]
+    },
+    {
+      "id": "track_13830b49b228a39bb0a0",
+      "title": "Red Rain  (2012 Remaster)",
+      "artist": "Peter Gabriel",
+      "album": "So  (2012 Remastered)",
+      "albumArtist": "Peter Gabriel",
+      "releaseDate": "1986",
+      "genre": "Art Rock - Baritone Vocal",
+      "vocalRole": "Baritone Vocal",
+      "durationLabel": "5:40",
+      "awards": [],
+      "attributes": [
+        "Drums",
+        "Room ambience",
+        "Stereo width",
+        "Depth",
+        "Baritone"
+      ]
+    },
+    {
+      "id": "track_cbf29b7682c4f38f9ed3",
+      "title": "Looking for the Happy (Dark-Side Mix)",
+      "artist": "Peter Gabriel",
+      "album": "o\\i",
+      "albumArtist": "Peter Gabriel",
+      "releaseDate": "2026-11-27",
+      "genre": "Art Rock - Baritone Vocal",
+      "vocalRole": "Baritone Vocal",
+      "durationLabel": "8:38",
+      "awards": [
+        {
+          "scope": "album",
+          "work": "i/o",
+          "year": 2025,
+          "category": "Best Engineered Album, Non-Classical",
+          "status": "winner",
+          "sourceUrl": "https://www.grammy.com/awards/categories/best-engineered-album-non-classical/2025/"
+        }
+      ],
+      "attributes": [
+        "Warm",
+        "Dark",
+        "Saturation",
+        "Baritone"
+      ]
+    },
+    {
+      "id": "track_d96169c1a26a699d4fb1",
+      "title": "Playing For Time (Bright-Side Mix)",
+      "artist": "Peter Gabriel",
+      "album": "i/o",
+      "albumArtist": "Peter Gabriel",
+      "releaseDate": "2023-12-01",
+      "genre": "Orchestral Pop",
+      "vocalRole": "Baritone/Tenor Male",
+      "durationLabel": "6:19",
+      "awards": [
+        {
+          "scope": "album",
+          "work": "i/o",
+          "year": 2025,
+          "category": "Best Engineered Album, Non-Classical",
+          "status": "winner",
+          "sourceUrl": "https://www.grammy.com/awards/categories/best-engineered-album-non-classical/2025/"
+        }
+      ],
+      "attributes": [
+        "Baritone"
+      ]
+    },
+    {
+      "id": "track_688866e2866e437da8dd",
+      "title": "Motion Sickness",
+      "artist": "Phoebe Bridgers",
+      "album": "Stranger in the Alps",
+      "albumArtist": "Phoebe Bridgers",
+      "releaseDate": "2017-09-22",
+      "genre": "Indie Rock",
+      "vocalRole": "Airy Female",
+      "durationLabel": "3:50",
+      "awards": [],
+      "attributes": [
+        "Guitar",
+        "Brass",
+        "Airy",
+        "Intimate"
+      ]
+    },
+    {
+      "id": "track_26f9d7f0228660385802",
+      "title": "Time",
+      "artist": "Pink Floyd",
+      "album": "Echoes: The Best of Pink Floyd",
+      "albumArtist": "Pink Floyd",
+      "releaseDate": "2001-11-06",
+      "genre": "Progressive Rock",
+      "vocalRole": "Classic Rock Male",
+      "durationLabel": "6:48",
+      "awards": [],
+      "attributes": [
+        "Percussion",
+        "Saxophone",
+        "Stereo width",
+        "Depth",
+        "Dark"
+      ]
+    },
+    {
+      "id": "track_d1d98590825c6ca69c05",
+      "title": "That Was A Dream",
+      "artist": "Pino Palladino, Blake Mills",
+      "album": "That Wasn't A Dream",
+      "albumArtist": "Pino Palladino, Blake Mills",
+      "releaseDate": "2025-08-22",
+      "genre": "Jazz Fusion",
+      "vocalRole": "Instrumental",
+      "durationLabel": "5:29",
+      "awards": [
+        {
+          "scope": "album",
+          "work": "That Wasn't A Dream",
+          "year": 2026,
+          "category": "Best Engineered Album, Non-Classical",
+          "status": "winner",
+          "sourceUrl": "https://www.grammy.com/awards/categories/best-engineered-album-non-classical/2026/"
+        }
+      ],
+      "attributes": [
+        "Bass",
+        "Depth",
+        "Groove",
+        "Instrumental"
+      ]
+    },
+    {
+      "id": "track_028679e4e4edff54001d",
+      "title": "Reckoner",
+      "artist": "Radiohead",
+      "album": "In Rainbows",
+      "albumArtist": "Radiohead",
+      "releaseDate": "2007-10-10",
+      "genre": "Art Rock",
+      "vocalRole": "Falsetto Male",
+      "durationLabel": "4:50",
+      "awards": [],
+      "attributes": [
+        "Drums",
+        "Room ambience",
+        "Stereo width",
+        "Bright",
+        "Falsetto"
+      ]
+    },
+    {
+      "id": "track_8df2c3b5cb511b9b2eb3",
+      "title": "Human",
+      "artist": "Rag'n'Bone Man",
+      "album": "Human (Deluxe)",
+      "albumArtist": null,
+      "releaseDate": "2016",
+      "genre": "Soul",
+      "vocalRole": "Gritty Baritone/Tenor",
+      "durationLabel": "3:20",
+      "awards": [],
+      "attributes": [
+        "Sub bass",
+        "Stereo width",
+        "Saturation",
+        "Punch",
+        "Baritone"
+      ]
+    },
+    {
+      "id": "track_6766ac089781e71cdb87",
+      "title": "Why We Speak",
+      "artist": "Robert Glasper, Q-Tip, Esperanza Spalding",
+      "album": "Black Radio III",
+      "albumArtist": "Robert Glasper",
+      "releaseDate": "2022-02-25",
+      "genre": "Jazz R&B",
+      "vocalRole": "Female + Male Vocal",
+      "durationLabel": "6:19",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Drums",
+        "Keys",
+        "Vocal harmonies",
+        "Groove",
+        "Instrumental"
+      ]
+    },
+    {
+      "id": "track_284416e6ec941400a900",
+      "title": "MALAMENTE (Cap.1: Augurio)",
+      "artist": "ROSALÍA",
+      "album": "El Mal Querer",
+      "albumArtist": "ROSALÍA",
+      "releaseDate": "2018-11-02",
+      "genre": "Avant-Pop",
+      "vocalRole": "Bright Pop/Flamenco Female",
+      "durationLabel": "2:30",
+      "awards": [],
+      "attributes": [
+        "Sub bass",
+        "Percussion",
+        "Dry",
+        "Bright",
+        "Punch"
+      ]
+    },
+    {
+      "id": "track_85451d85b57f9190c10c",
+      "title": "Berghain",
+      "artist": "ROSALÍA, Björk, Yves Tumor",
+      "album": "Berghain",
+      "albumArtist": "ROSALÍA, Björk, Yves Tumor",
+      "releaseDate": "2025-10-27",
+      "genre": "Avant-Pop",
+      "vocalRole": "3 Contrasting Vocals",
+      "durationLabel": "2:59",
+      "awards": [
+        {
+          "scope": "album",
+          "work": "LUX (Complete Works)",
+          "year": 2027,
+          "category": "Best Engineered Album, Non-Classical",
+          "status": "nominee",
+          "sourceUrl": "https://www.grammy.com/albums/lux-complete-works/"
+        }
+      ],
+      "attributes": [
+        "Sub bass",
+        "Strings"
+      ]
+    },
+    {
+      "id": "track_89ba7d9dfcf3b6cc7bc6",
+      "title": "I'm Not So Sure",
+      "artist": "Roy Hargrove",
+      "album": "Earfood",
+      "albumArtist": "Roy Hargrove",
+      "releaseDate": "2007",
+      "genre": "Soul Jazz",
+      "vocalRole": "Instrumental",
+      "durationLabel": "5:49",
+      "awards": [],
+      "attributes": [
+        "Drums",
+        "Brass",
+        "Room ambience",
+        "Depth",
+        "Warm",
+        "Groove",
+        "Instrumental"
+      ]
+    },
+    {
+      "id": "track_8e11c0d2ed09baccc6f8",
+      "title": "Espresso",
+      "artist": "Sabrina Carpenter",
+      "album": "Espresso",
+      "albumArtist": "Sabrina Carpenter",
+      "releaseDate": "2024-04-11",
+      "genre": "Dance Pop",
+      "vocalRole": "Bright Pop Female",
+      "durationLabel": "2:55",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Airy",
+        "Bright",
+        "Groove"
+      ]
+    },
+    {
+      "id": "track_c702f97b8f8da504c3b9",
+      "title": "Doomsday",
+      "artist": "Searching the Architect",
+      "album": "Doomsday",
+      "albumArtist": "Searching the Architect",
+      "releaseDate": "2024-07-19",
+      "genre": "Metalcore",
+      "vocalRole": "Heavy Rock / Screams",
+      "durationLabel": "6:53",
+      "awards": [],
+      "attributes": [
+        "Stereo width"
+      ]
+    },
+    {
+      "id": "track_2891ba4ea9cc6d9f2250",
+      "title": "Electricity (feat. Diplo, Dua Lipa & Mark Ronson) (Acoustic)",
+      "artist": "Silk City, Diplo, Dua Lipa, Mark Ronson",
+      "album": "Electricity (feat. Diplo, Dua Lipa & Mark Ronson) (Acoustic)",
+      "albumArtist": "Silk City, Diplo, Dua Lipa, Mark Ronson",
+      "releaseDate": "2018-10-19",
+      "genre": "Acoustic Pop",
+      "vocalRole": "Clear Pop Female",
+      "durationLabel": "4:13",
+      "awards": [],
+      "attributes": [
+        "Acoustic",
+        "Piano",
+        "Dry"
+      ]
+    },
+    {
+      "id": "track_8cf29fa534a9a5f5fc02",
+      "title": "Electricity (feat. Diplo, Dua Lipa & Mark Ronson) (Ten Ven Remix)",
+      "artist": "Silk City, Diplo, Dua Lipa, Mark Ronson",
+      "album": "Electricity (feat. Diplo, Dua Lipa & Mark Ronson) (Ten Ven Remix)",
+      "albumArtist": "Silk City, Diplo, Dua Lipa, Mark Ronson",
+      "releaseDate": "2018-11-02",
+      "genre": "Club House",
+      "vocalRole": "Clear Pop Female",
+      "durationLabel": "4:22",
+      "awards": [],
+      "attributes": [
+        "Sub bass"
+      ]
+    },
+    {
+      "id": "track_04efb4c333737cb8180e",
+      "title": "Electricity (feat. Diplo & Mark Ronson)",
+      "artist": "Silk City, Dua Lipa, Diplo, Mark Ronson",
+      "album": "Electricity (feat. Diplo & Mark Ronson)",
+      "albumArtist": "Silk City, Dua Lipa, Diplo, Mark Ronson",
+      "releaseDate": "2018-09-06",
+      "genre": "Piano House",
+      "vocalRole": "Clear Pop Female",
+      "durationLabel": "3:58",
+      "awards": [],
+      "attributes": [
+        "Piano",
+        "Bright",
+        "Punch"
+      ]
+    },
+    {
+      "id": "track_f11c9874f5211937efc2",
+      "title": "Leave The Door Open",
+      "artist": "Bruno Mars, Anderson .Paak, Silk Sonic",
+      "album": "An Evening With Silk Sonic",
+      "albumArtist": "Bruno Mars, Anderson .Paak, Silk Sonic",
+      "releaseDate": "2021-11-12",
+      "genre": "Retro Soul",
+      "vocalRole": "Smooth Tenor/Falsetto",
+      "durationLabel": "4:02",
+      "awards": [],
+      "attributes": [
+        "Warm",
+        "Analog texture",
+        "Falsetto"
+      ]
+    },
+    {
+      "id": "track_599a497a018dae62f0cb",
+      "title": "Smokin Out The Window",
+      "artist": "Bruno Mars, Anderson .Paak, Silk Sonic",
+      "album": "An Evening With Silk Sonic",
+      "albumArtist": "Bruno Mars, Anderson .Paak, Silk Sonic",
+      "releaseDate": "2021-11-12",
+      "genre": "Retro Soul",
+      "vocalRole": "Smooth Tenor/Falsetto",
+      "durationLabel": "3:17",
+      "awards": [],
+      "attributes": [
+        "Brass",
+        "Vocal harmonies",
+        "Dry",
+        "Falsetto"
+      ]
+    },
+    {
+      "id": "track_85d28aa825ce9d47a228",
+      "title": "Rumble",
+      "artist": "Skrillex, Fred again.., Flowdan",
+      "album": "Rumble",
+      "albumArtist": "Skrillex, Fred again.., Flowdan",
+      "releaseDate": "2023-01-04",
+      "genre": "Dubstep",
+      "vocalRole": "Deep Spoken/Gritty Male",
+      "durationLabel": "2:27",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Sub bass",
+        "Depth",
+        "Saturation",
+        "Punch"
+      ]
+    },
+    {
+      "id": "track_f638d1feed2d2cbd896f",
+      "title": "The Summoning",
+      "artist": "Sleep Token",
+      "album": "Take Me Back To Eden",
+      "albumArtist": "Sleep Token",
+      "releaseDate": "2023-05-19",
+      "genre": "Alternative Metal",
+      "vocalRole": "Dynamic Baritone/Tenor",
+      "durationLabel": "6:36",
+      "awards": [],
+      "attributes": [
+        "Guitar",
+        "Groove",
+        "Baritone"
+      ]
+    },
+    {
+      "id": "track_ee7abfc971d361d1147f",
+      "title": "Faceshopping",
+      "artist": "SOPHIE",
+      "album": "Faceshopping",
+      "albumArtist": "SOPHIE",
+      "releaseDate": "2018-02-09",
+      "genre": "Experimental Electronic",
+      "vocalRole": "Processed / Experimental",
+      "durationLabel": "4:09",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Sub bass",
+        "Synths"
+      ]
+    },
+    {
+      "id": "track_f224a20f6c094750fe0e",
+      "title": "Circle With Me",
+      "artist": "Spiritbox",
+      "album": "Circle With Me",
+      "albumArtist": "Spiritbox",
+      "releaseDate": "2021-04-30",
+      "genre": "Metalcore",
+      "vocalRole": "Soaring + Harsh Female",
+      "durationLabel": "3:54",
+      "awards": [],
+      "attributes": [
+        "Guitar",
+        "Drums"
+      ]
+    },
+    {
+      "id": "track_a5af4de701be1a2a2252",
+      "title": "Babylon Sisters",
+      "artist": "Steely Dan",
+      "album": "Gaucho",
+      "albumArtist": "Steely Dan",
+      "releaseDate": "1980",
+      "genre": "Jazz Rock",
+      "vocalRole": "Dry Midrange Male",
+      "durationLabel": "5:53",
+      "awards": [
+        {
+          "scope": "album",
+          "work": "Gaucho",
+          "year": 1982,
+          "category": "Best Engineered Recording - Non-Classical",
+          "status": "winner",
+          "sourceUrl": "https://www.grammy.com/artists/bill-schnee/16013/"
+        }
+      ],
+      "attributes": [
+        "Dry"
+      ]
+    },
+    {
+      "id": "track_93af518ad7aa930df2b0",
+      "title": "Aja",
+      "artist": "Steely Dan",
+      "album": "Aja",
+      "albumArtist": "Steely Dan",
+      "releaseDate": "1977-01-01",
+      "genre": "Jazz Rock",
+      "vocalRole": "Dry Midrange Male",
+      "durationLabel": "7:58",
+      "awards": [
+        {
+          "scope": "album",
+          "work": "Aja",
+          "year": 1978,
+          "category": "Best Engineered Recording - Non-Classical",
+          "status": "winner",
+          "sourceUrl": "https://www.grammy.com/songs/aja/"
+        }
+      ],
+      "attributes": [
+        "Dry"
+      ]
+    },
+    {
+      "id": "track_1131270a17d6226c51cf",
+      "title": "The Hounds Of Winter",
+      "artist": "Sting",
+      "album": "Mercury Falling",
+      "albumArtist": "Sting",
+      "releaseDate": "1996",
+      "genre": "Pop Rock",
+      "vocalRole": "Warm Midrange Male",
+      "durationLabel": "5:27",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Depth",
+        "Warm"
+      ]
+    },
+    {
+      "id": "track_839560175e1b9ec23205",
+      "title": "Manodzi",
+      "artist": "Stonebwoy, Angelique Kidjo",
+      "album": "5Th Dimension",
+      "albumArtist": "Stonebwoy",
+      "releaseDate": "2023-04-28",
+      "genre": "Afropop",
+      "vocalRole": "Male + Female Vocal",
+      "durationLabel": "3:46",
+      "awards": [],
+      "attributes": [
+        "Groove"
+      ]
+    },
+    {
+      "id": "track_966f3d0a2ba9cae626d8",
+      "title": "L’enfer",
+      "artist": "Stromae",
+      "album": "2022 Mega Hits",
+      "albumArtist": "Various Artists",
+      "releaseDate": "2022-05-11",
+      "genre": "Art Pop - Baritone Vocal",
+      "vocalRole": "Baritone Vocal",
+      "durationLabel": "3:10",
+      "awards": [],
+      "attributes": [
+        "Sub bass",
+        "Baritone"
+      ]
+    },
+    {
+      "id": "track_f3fd05f206286489f82d",
+      "title": "Ferris Wheel",
+      "artist": "Sylvan Esso",
+      "album": "Free Love",
+      "albumArtist": "Sylvan Esso",
+      "releaseDate": "2020-09-25",
+      "genre": "Electropop",
+      "vocalRole": "Bright Indie Female",
+      "durationLabel": "2:58",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Dry",
+        "Bright"
+      ]
+    },
+    {
+      "id": "track_456a41233d64956d96d8",
+      "title": "Let It Happen",
+      "artist": "Tame Impala",
+      "album": "Currents",
+      "albumArtist": "Tame Impala",
+      "releaseDate": "2015-07-17",
+      "genre": "Psychedelic Pop",
+      "vocalRole": "Reverb-Washed Male",
+      "durationLabel": "7:48",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Drums",
+        "Synths",
+        "Reverb",
+        "Stereo width",
+        "Punch"
+      ]
+    },
+    {
+      "id": "track_fe68a757af670a49758b",
+      "title": "The Red Cliff",
+      "artist": "Taro Iwashiro",
+      "album": "The Crossing (Original Soundtrack Album)",
+      "albumArtist": "Taro Iwashiro",
+      "releaseDate": "2016-05-20",
+      "genre": "Film Score",
+      "vocalRole": "Instrumental / Score",
+      "durationLabel": "8:12",
+      "awards": [],
+      "attributes": [
+        "Strings",
+        "Depth",
+        "Instrumental"
+      ]
+    },
+    {
+      "id": "track_3d3f267e1a523d2d196c",
+      "title": "Anti-Hero",
+      "artist": "Taylor Swift",
+      "album": "Midnights",
+      "albumArtist": "Taylor Swift",
+      "releaseDate": "2022-10-21",
+      "genre": "Synth Pop",
+      "vocalRole": "Clear Pop Female",
+      "durationLabel": "3:21",
+      "awards": [],
+      "attributes": [
+        "Synths",
+        "Warm"
+      ]
+    },
+    {
+      "id": "track_9a472674474d5e91a04c",
+      "title": "kulungile",
+      "artist": "Thandiswa, Nduduzo Makhathini",
+      "album": "kulungile",
+      "albumArtist": "Thandiswa, Nduduzo Makhathini",
+      "releaseDate": "2024-04-12",
+      "genre": "Afro Jazz",
+      "vocalRole": "Female Vocal / Piano",
+      "durationLabel": "5:47",
+      "awards": [],
+      "attributes": [
+        "Acoustic",
+        "Piano",
+        "Room ambience",
+        "Depth"
+      ]
+    },
+    {
+      "id": "track_9d88ab644f5a460f3a23",
+      "title": "Fly Away",
+      "artist": "The Black Eyed Peas",
+      "album": "Elephunk",
+      "albumArtist": "The Black Eyed Peas",
+      "releaseDate": "2003",
+      "genre": "Hip-Hop",
+      "vocalRole": "Male + Female Rap/Pop",
+      "durationLabel": "3:35",
+      "awards": [],
+      "attributes": [
+        "Punch"
+      ]
+    },
+    {
+      "id": "track_6deca921012bfa39196d",
+      "title": "No One Noticed",
+      "artist": "The Marías",
+      "album": "If Only + No One Noticed",
+      "albumArtist": "The Marías",
+      "releaseDate": "2024-05-03",
+      "genre": "Dream Pop",
+      "vocalRole": "Breathy Dreamy Female",
+      "durationLabel": "3:57",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Reverb",
+        "Stereo width",
+        "Warm",
+        "Airy"
+      ]
+    },
+    {
+      "id": "track_45fdcd880107121e2872",
+      "title": "Light Years",
+      "artist": "The National",
+      "album": "I Am Easy to Find",
+      "albumArtist": "The National",
+      "releaseDate": "2019-05-17",
+      "genre": "Indie Rock - Baritone Vocal",
+      "vocalRole": "Baritone Vocal",
+      "durationLabel": "3:33",
+      "awards": [],
+      "attributes": [
+        "Warm",
+        "Baritone"
+      ]
+    },
+    {
+      "id": "track_1c843d4d15c53932d81f",
+      "title": "Nobody Else Will Be There",
+      "artist": "The National",
+      "album": "Sleep Well Beast",
+      "albumArtist": "The National",
+      "releaseDate": "2017-09-08",
+      "genre": "Indie Rock - Baritone Vocal",
+      "vocalRole": "Baritone Vocal",
+      "durationLabel": "4:41",
+      "awards": [
+        {
+          "scope": "album",
+          "work": "Sleep Well Beast",
+          "year": 2018,
+          "category": "Best Alternative Music Album",
+          "status": "winner",
+          "sourceUrl": "https://www.grammy.com/albums/sleep-well-beast/"
+        }
+      ],
+      "attributes": [
+        "Piano",
+        "Synths",
+        "Depth",
+        "Dark",
+        "Baritone"
+      ]
+    },
+    {
+      "id": "track_919ffca8e60899b347b9",
+      "title": "Thinking of a Place",
+      "artist": "The War On Drugs",
+      "album": "A Deeper Understanding",
+      "albumArtist": "The War On Drugs",
+      "releaseDate": "2017-08-25",
+      "genre": "Heartland Rock",
+      "vocalRole": "Warm Rock Male",
+      "durationLabel": "11:11",
+      "awards": [],
+      "attributes": [
+        "Guitar",
+        "Drums",
+        "Synths",
+        "Stereo width",
+        "Warm",
+        "Analog texture"
+      ]
+    },
+    {
+      "id": "track_05e28312dae4cb748eac",
+      "title": "Blinding Lights",
+      "artist": "The Weeknd",
+      "album": "After Hours",
+      "albumArtist": "The Weeknd",
+      "releaseDate": "2020-03-20",
+      "genre": "Synth Pop",
+      "vocalRole": "Smooth Tenor Male",
+      "durationLabel": "3:20",
+      "awards": [],
+      "attributes": [
+        "Synths",
+        "Bright",
+        "Punch"
+      ]
+    },
+    {
+      "id": "track_707b4c3ae89494a2b064",
+      "title": "saudade boa",
+      "artist": "TIAGO IORC",
+      "album": "DARAMÔ",
+      "albumArtist": "TIAGO IORC",
+      "releaseDate": "2022-11-03",
+      "genre": "Acoustic Pop",
+      "vocalRole": "Warm Male",
+      "durationLabel": "2:56",
+      "awards": [
+        {
+          "scope": "album",
+          "work": "Daramô",
+          "year": 2023,
+          "category": "Latin Grammy: Best Engineered Album",
+          "status": "nominee",
+          "sourceUrl": "https://www.latingrammy.com/en/awards/categories/best-engineered-album/2023/"
+        }
+      ],
+      "attributes": [
+        "Warm"
+      ]
+    },
+    {
+      "id": "track_db685b671e6defe9eb4d",
+      "title": "Crawling Back To You (Album Version)",
+      "artist": "Tom Petty",
+      "album": "Wildflowers",
+      "albumArtist": "Tom Petty",
+      "releaseDate": "1994",
+      "genre": "Folk Rock",
+      "vocalRole": "Dry Midrange Male",
+      "durationLabel": "5:06",
+      "awards": [],
+      "attributes": [
+        "Guitar",
+        "Drums",
+        "Room ambience",
+        "Dry"
+      ]
+    },
+    {
+      "id": "track_d6a2e45094fbba886816",
+      "title": "It's Good To Be King (Album Version)",
+      "artist": "Tom Petty",
+      "album": "Wildflowers",
+      "albumArtist": "Tom Petty",
+      "releaseDate": "1994",
+      "genre": "Heartland Rock",
+      "vocalRole": "Dry Midrange Male",
+      "durationLabel": "5:11",
+      "awards": [],
+      "attributes": [
+        "Guitar",
+        "Drums",
+        "Stereo width",
+        "Warm",
+        "Dry",
+        "Punch"
+      ]
+    },
+    {
+      "id": "track_dc87dbc53666b689bc3f",
+      "title": "I Get A Kick Out Of You",
+      "artist": "Tony Bennett, Lady Gaga",
+      "album": "Love For Sale (Deluxe)",
+      "albumArtist": "Tony Bennett, Lady Gaga",
+      "releaseDate": "2021-10-01",
+      "genre": "Vocal Jazz",
+      "vocalRole": "Baritone + Alto/Mezzo",
+      "durationLabel": "3:34",
+      "awards": [
+        {
+          "scope": "album",
+          "work": "Love For Sale",
+          "year": 2022,
+          "category": "Best Engineered Album, Non-Classical",
+          "status": "winner",
+          "sourceUrl": "https://www.grammy.com/awards/categories/best-engineered-album-non-classical/2022/"
+        }
+      ],
+      "attributes": [
+        "Baritone"
+      ]
+    },
+    {
+      "id": "track_9cf79b5fe1103efe25df",
+      "title": "Det hev ei rosa sprunge",
+      "artist": "Trio Mediæval",
+      "album": "YULE",
+      "albumArtist": "Trio Mediæval",
+      "releaseDate": "2024-11-22",
+      "genre": "Vocal Ensemble",
+      "vocalRole": "Female Vocal Ensemble",
+      "durationLabel": "2:50",
+      "awards": [],
+      "attributes": [
+        "Room ambience"
+      ]
+    },
+    {
+      "id": "track_1db1f81bc6b9359717e8",
+      "title": "My My My!",
+      "artist": "Troye Sivan",
+      "album": "Lipsync For Your Life",
+      "albumArtist": "Various Artists",
+      "releaseDate": "2021-12-24",
+      "genre": "Dance Pop",
+      "vocalRole": "Smooth Pop Male",
+      "durationLabel": "3:25",
+      "awards": [],
+      "attributes": [
+        "Sub bass",
+        "Synths",
+        "Airy",
+        "Punch"
+      ]
+    },
+    {
+      "id": "track_3b13d486aaa3271ea6c0",
+      "title": "Jumpsuit",
+      "artist": "twenty one pilots",
+      "album": "Jumpsuit / Nico and the Niners",
+      "albumArtist": "twenty one pilots",
+      "releaseDate": "2018-07-11",
+      "genre": "Alternative Rock",
+      "vocalRole": "Dynamic Rock/Rap Male",
+      "durationLabel": "3:59",
+      "awards": [],
+      "attributes": [
+        "Bass",
+        "Saturation",
+        "Punch"
+      ]
+    },
+    {
+      "id": "track_68f6aed1db4994d985b5",
+      "title": "Water",
+      "artist": "Tyla",
+      "album": "TYLA",
+      "albumArtist": "Tyla",
+      "releaseDate": "2024-03-22",
+      "genre": "Amapiano",
+      "vocalRole": "Silky Pop Female",
+      "durationLabel": "3:20",
+      "awards": [],
+      "attributes": [
+        "Piano",
+        "Bass",
+        "Drums",
+        "Airy",
+        "Bright"
+      ]
+    },
+    {
+      "id": "track_0de62c0e69e5367768e2",
+      "title": "On My Mama",
+      "artist": "Victoria Monét",
+      "album": "JAGUAR II",
+      "albumArtist": "Victoria Monét",
+      "releaseDate": "2023-08-25",
+      "genre": "Contemporary R&B",
+      "vocalRole": "Warm R&B Female",
+      "durationLabel": "3:04",
+      "awards": [
+        {
+          "scope": "album",
+          "work": "JAGUAR II",
+          "year": 2024,
+          "category": "Best Engineered Album, Non-Classical",
+          "status": "winner",
+          "sourceUrl": "https://www.grammy.com/awards/categories/best-engineered-album-non-classical/2024/"
+        }
+      ],
+      "attributes": [
+        "Bass",
+        "Brass",
+        "Warm"
+      ]
+    },
+    {
+      "id": "track_1f63401f46f75d6fccbd",
+      "title": "Chaise Longue",
+      "artist": "Wet Leg",
+      "album": "Angelica",
+      "albumArtist": "Wet Leg",
+      "releaseDate": "2022-02-28",
+      "genre": "Post-Punk",
+      "vocalRole": "Deadpan Female",
+      "durationLabel": "3:17",
+      "awards": [],
+      "attributes": [
+        "Guitar",
+        "Bass",
+        "Drums",
+        "Dry",
+        "Punch"
+      ]
+    },
+    {
+      "id": "track_f3d6e86b289cdb016419",
+      "title": "Till Tomorrow",
+      "artist": "Yello, Till Brönner",
+      "album": "Hotel Lounge Music",
+      "albumArtist": "Various Artists",
+      "releaseDate": "2024-12-24",
+      "genre": "Electronic",
+      "vocalRole": "Instrumental / Trumpet",
+      "durationLabel": "4:16",
+      "awards": [],
+      "attributes": [
+        "Sub bass",
+        "Brass",
+        "Room ambience",
+        "Instrumental"
+      ]
+    },
+    {
+      "id": "track_ce4f2d405e0ab24c1d8e",
+      "title": "The Middle",
+      "artist": "ZEDD, Maren Morris, Grey",
+      "album": "The Middle",
+      "albumArtist": "ZEDD, Maren Morris, Grey",
+      "releaseDate": "2018-01-23",
+      "genre": "Dance Pop",
+      "vocalRole": "Bright Pop Female",
+      "durationLabel": "3:05",
+      "awards": [],
+      "attributes": [
+        "Percussion",
+        "Bright"
+      ]
+    },
+    {
+      "id": "track_96d4e72bcc67b010d24a",
+      "title": "saman",
+      "artist": "Ólafur Arnalds",
+      "album": "\"Canon\": Classical & Contemporary Piano",
+      "albumArtist": "Claude Debussy",
+      "releaseDate": "2026-05-08",
+      "genre": "Neo-Classical",
+      "vocalRole": "Instrumental",
+      "durationLabel": "2:12",
+      "awards": [],
+      "attributes": [
+        "Piano",
+        "Room ambience",
+        "Depth",
+        "Airy",
+        "Intimate",
+        "Instrumental"
+      ]
+    }
+  ]
+}

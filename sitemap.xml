@@ -64,4 +64,9 @@
       <image:loc>https://www.aaronruddick.com/pictures/artist/aaron-ruddick-singer-songwriter.jpg</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://www.aaronruddick.com/mixing-mastering-reference-tracks.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>
